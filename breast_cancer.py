@@ -24,10 +24,10 @@ print(X_test.shape, y_test.shape)
 model = LogisticRegression(max_iter=5000)
 model.fit(X_train, y_train)
 
-# 4. Predict on test data
+# Predict on test data
 y_pred = model.predict(X_test)
 print("Actual Values:", y_test)
 print("Predicted Values:", y_pred)
 
-# 5. Check accuracy
+# Check accuracy
 print("Accuracy:", accuracy_score(y_test, y_pred))
